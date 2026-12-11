@@ -8,7 +8,7 @@ contract.
 A **reference server** is available:
 [shopify-ai-assistant-demo](https://github.com/aaronksaunders/shopify-ai-assistant-demo). It happens
 to use TanStack Start and TanStack AI. Run it, read it or copy from it; nothing in the app requires it.
-For something smaller, [`examples/express`](examples/express) does the core of this contract with
+For something smaller, [`examples/express`](https://github.com/aaronksaunders/shopify-ai-assistant-demo/tree/main/examples/express) does the core of this contract with
 Express and the Vercel AI SDK.
 
 1. [The endpoints](#1-the-endpoints)
@@ -251,7 +251,8 @@ const result = streamText({
 
 Every tool call in the history needs a result before you send it to the model, so add a placeholder for
 one the app never answered. Working versions of both translations:
-[`agui.ts`](examples/express/src/agui.ts) and [`messages.ts`](examples/express/src/messages.ts).
+[`agui.ts`](https://github.com/aaronksaunders/shopify-ai-assistant-demo/blob/main/examples/express/src/agui.ts) and
+[`messages.ts`](https://github.com/aaronksaunders/shopify-ai-assistant-demo/blob/main/examples/express/src/messages.ts).
 
 ## 7. Server tools
 
