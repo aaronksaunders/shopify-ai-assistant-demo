@@ -2,6 +2,13 @@
 
 This is a **reference server** for [capacitor-shopify-assistant](https://www.npmjs.com/package/capacitor-shopify-assistant), the AI shopping assistant package for Capacitor apps. Run it as it is, copy from it, or ignore it: **you can build your own server in any language or framework**, following [Build your own server](BUILD-YOUR-OWN-SERVER.md). [TanStack Start](https://tanstack.com/start) and [TanStack AI](https://tanstack.com/ai) are just how this one does it.
 
+There are two to start from. This page is about the one in `app/`, unless it says otherwise.
+
+| Server | Built with | What you get |
+| --- | --- | --- |
+| [`app/`](app) | TanStack Start and TanStack AI | Everything below, a web page, Claude or Ollama |
+| [`examples/express/`](examples/express) | Express and the Vercel AI SDK, in TypeScript | A smaller one to read and copy: chat, product search, add to cart and checkout. Claude only. Reuses code from `app/`, so it needs the whole repository |
+
 It also serves a web page: give it a Shopify store's domain and chat with an assistant running on that store's catalog. It uses Claude, or a free local model through Ollama.
 
 - [Run it](#run-it)

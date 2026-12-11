@@ -8,6 +8,8 @@ contract.
 A **reference server** is available:
 [shopify-ai-assistant-demo](https://github.com/aaronksaunders/shopify-ai-assistant-demo). It happens
 to use TanStack Start and TanStack AI. Run it, read it or copy from it; nothing in the app requires it.
+For something smaller, [`examples/express`](examples/express) does the core of this contract with
+Express and the Vercel AI SDK.
 
 1. [The endpoints](#1-the-endpoints)
 2. [CORS](#2-cors)
@@ -226,6 +228,30 @@ export async function handle(request: Request) {
   return toServerSentEventsResponse(stream);
 }
 ```
+
+### With the Vercel AI SDK on the server
+
+The AI SDK's own stream format is not AG-UI, so translate its stream into the events in section 5. A
+tool declared without `execute` is a client tool: the SDK stops there, which gives you step 1 above.
+
+```ts
+const result = streamText({
+  model: yourModel,
+  instructions: yourSystemPrompt,
+  messages: toModelMessages(body.messages), // AG-UI messages to AI SDK messages
+  tools: {
+    add_to_cart: tool({ description, inputSchema }), // no execute: the app runs it
+    search_products: tool({ description, inputSchema, execute }),
+  },
+  maxOutputTokens: 2000,
+  stopWhen: isStepCount(8),
+});
+// Write result.stream out as AG-UI events.
+```
+
+Every tool call in the history needs a result before you send it to the model, so add a placeholder for
+one the app never answered. Working versions of both translations:
+[`agui.ts`](examples/express/src/agui.ts) and [`messages.ts`](examples/express/src/messages.ts).
 
 ## 7. Server tools
 
