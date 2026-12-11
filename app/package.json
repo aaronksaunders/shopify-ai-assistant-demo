@@ -1,0 +1,46 @@
+{
+  "name": "storefront-assistant-demo",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "start": "node .output/server/index.mjs",
+    "typecheck": "tsc",
+    "check": "tsx scripts/check-store.ts",
+    "test:e2e": "playwright test",
+    "test:e2e:report": "playwright show-report e2e-report",
+    "test:unit": "node --import tsx --test src/server/*.test.ts src/shared/*.test.ts",
+    "test:live": "node --import tsx --test src/server/live/*.test.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@tanstack/ai": "^1.8.0",
+    "@tanstack/ai-anthropic": "^1.2.1",
+    "@tanstack/ai-client": "^1.2.1",
+    "@tanstack/ai-ollama": "^1.1.1",
+    "@tanstack/ai-react": "^1.1.1",
+    "@tanstack/react-router": "^1.170.46",
+    "@tanstack/react-start": "^1.169.7",
+    "dotenv": "^18.0.10",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "undici": "^8.12.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.7",
+    "@types/react": "^19.3.1",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "nitro": "^3.0.261103-rc",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  },
+  "private": true
+}

@@ -1,0 +1,11 @@
+{
+  "assistantName": "Example Store Guide",
+  "brandColor": "#2f4a3a",
+  "greeting": "Hi! I'm the Example Store Guide. Tell me what you're looking for and I'll help you find it.",
+  "suggestions": [
+    "What size should I get?",
+    "What do you recommend as a gift?",
+    "What's your return policy?"
+  ],
+  "notes": "Tone: upbeat, never pushy."
+}

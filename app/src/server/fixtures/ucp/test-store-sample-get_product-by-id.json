@@ -1,0 +1,266 @@
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+        "content": [
+            {
+                "type": "text",
+                "text": "{\"ucp\":{\"version\":\"2026-08-25\",\"status\":\"success\",\"services\":{\"dev.ucp.shopping\":[]},\"capabilities\":{\"dev.ucp.shopping.checkout\":[{\"version\":\"2026-08-25\",\"spec\":\"https://ucp.dev/2026-08-25/specification/shopping/checkout/\",\"schema\":\"https://ucp.dev/2026-08-25/schemas/shopping/checkout.json\"}],\"dev.ucp.shopping.fulfillment\":[{\"version\":\"2026-08-25\",\"spec\":\"https://ucp.dev/2026-08-25/specification/shopping/extensions/fulfillment/\",\"schema\":\"https://ucp.dev/2026-08-25/schemas/shopping/fulfillment.json\",\"extends\":[\"dev.ucp.shopping.checkout\",\"dev.ucp.shopping.cart\"],\"requires\":{\"protocol\":{\"min\":\"2026-08-25\"}},\"config\":{\"multi_destination\":[],\"method_combinations\":[[\"shipping\"],[\"pickup\"]]}}],\"dev.ucp.shopping.buyer_consent\":[{\"version\":\"2026-08-25\",\"spec\":\"https://ucp.dev/2026-08-25/specification/shopping/extensions/buyer-consent/\",\"schema\":\"https://ucp.dev/2026-08-25/schemas/shopping/buyer_consent.json\",\"extends\":[\"dev.ucp.shopping.cart\",\"dev.ucp.shopping.checkout\"],\"requires\":{\"protocol\":{\"min\":\"2026-08-25\"}}}],\"dev.ucp.shopping.discount\":[{\"version\":\"2026-08-25\",\"spec\":\"https://ucp.dev/2026-08-25/specification/shopping/extensions/discount/\",\"schema\":\"https://ucp.dev/2026-08-25/schemas/shopping/discount.json\",\"extends\":[\"dev.ucp.shopping.checkout\",\"dev.ucp.shopping.cart\"],\"requires\":{\"protocol\":{\"min\":\"2026-08-25\"}}}],\"dev.ucp.shopping.cart\":[{\"version\":\"2026-08-25\",\"spec\":\"https://ucp.dev/2026-08-25/specification/shopping/cart/\",\"schema\":\"https://ucp.dev/2026-08-25/schemas/shopping/cart.json\"}],\"dev.ucp.shopping.order\":[{\"version\":\"2026-08-25\",\"spec\":\"https://ucp.dev/2026-08-25/specification/shopping/order/\",\"schema\":\"https://ucp.dev/2026-08-25/schemas/shopping/order.json\"}],\"dev.ucp.shopping.permalink\":[{\"version\":\"2026-08-25\",\"spec\":\"https://ucp.dev/2026-08-25/specification/permalink/\",\"schema\":\"https://ucp.dev/2026-08-25/schemas/shopping/permalink.json\",\"config\":{\"endpoint\":\"https://test-store-sample.myshopify.com/buy\"}}],\"dev.shopify.shopping.declared_fields\":[{\"version\":\"2026-08-25\",\"spec\":\"https://shopify.dev/docs/agents/carts-and-checkout/declared-fields\",\"schema\":\"https://shopify.dev/ucp/schemas/2026-08-25/shopify_shopping_declared_fields.json\",\"extends\":[\"dev.ucp.shopping.cart\",\"dev.ucp.shopping.checkout\",\"dev.ucp.shopping.order\"],\"requires\":{\"protocol\":{\"min\":\"2026-08-25\"}}}],\"dev.ucp.shopping.catalog.search\":[{\"version\":\"2026-08-25\",\"spec\":\"https://ucp.dev/2026-08-25/specification/shopping/catalog/\",\"schema\":\"https://ucp.dev/2026-08-25/schemas/shopping/catalog_search.json\"}],\"dev.ucp.shopping.catalog.lookup\":[{\"version\":\"2026-08-25\",\"spec\":\"https://ucp.dev/2026-08-25/specification/shopping/catalog/\",\"schema\":\"https://ucp.dev/2026-08-25/schemas/shopping/catalog_lookup.json\"}],\"dev.shopify.catalog\":[{\"version\":\"2026-08-25\",\"spec\":\"https://shopify.dev/docs/agents/catalog/storefront-catalog\",\"schema\":\"https://shopify.dev/ucp/schemas/2026-08-25/shopify_catalog.json\",\"extends\":[\"dev.ucp.shopping.catalog.search\",\"dev.ucp.shopping.catalog.lookup\"],\"requires\":{\"protocol\":{\"min\":\"2026-08-25\"}}}],\"dev.ucp.common.ask\":[{\"version\":\"2026-08-25\",\"spec\":\"https://ucp.dev/2026-08-25/specification/common/ask/\",\"schema\":\"https://ucp.dev/2026-08-25/schemas/common/ask.json\"}]},\"payment_handlers\":{}},\"product\":{\"id\":\"gid://shopify/Product/8206745534599\",\"title\":\"The Hidden Snowboard\",\"description\":{\"html\":\"\"},\"handle\":\"the-hidden-snowboard\",\"price_range\":{\"min\":{\"amount\":74995,\"currency\":\"USD\"},\"max\":{\"amount\":74995,\"currency\":\"USD\"}},\"list_price_range\":{\"min\":{\"amount\":0,\"currency\":\"USD\"},\"max\":{\"amount\":0,\"currency\":\"USD\"}},\"variants\":[{\"id\":\"gid://shopify/ProductVariant/43184917545095\",\"title\":\"Default Title\",\"description\":{\"html\":\"\"},\"price\":{\"amount\":74995,\"currency\":\"USD\"},\"availability\":{\"available\":true},\"options\":[{\"name\":\"Title\",\"label\":\"Default Title\"}],\"media\":[{\"type\":\"image\",\"url\":\"https://cdn.shopify.com/s/files/1/0685/0779/5591/files/Main_c8ff0b5d-c712-429a-be00-b29bd55cbc9d.jpg?v=1757543692\",\"alt_text\":\"The top view and bottom view of a snowboard. The top view is black with a singular peach cube.\\n        The bottom view has a graphic of a stack of blocks in a gradient from light blue, to pink to peach.\"}],\"requires\":{\"shipping\":true,\"selling_plan\":false},\"checkout_url\":\"https://test-store-sample.myshopify.com/cart/43184917545095:1\"}],\"options\":[{\"name\":\"Title\",\"values\":[{\"label\":\"Default Title\"}]}],\"media\":[{\"type\":\"image\",\"url\":\"https://cdn.shopify.com/s/files/1/0685/0779/5591/files/Main_c8ff0b5d-c712-429a-be00-b29bd55cbc9d.jpg?v=1757543692\",\"alt_text\":\"The top view and bottom view of a snowboard. The top view is black with a singular peach cube.\\n        The bottom view has a graphic of a stack of blocks in a gradient from light blue, to pink to peach.\"}],\"selected\":[{\"name\":\"Title\",\"label\":\"Default Title\"}],\"gift_card\":false,\"collections\":[{\"id\":\"gid://shopify/Collection/306674860167\",\"handle\":\"automated-collection\",\"title\":\"Automated Collection\",\"description\":{\"html\":\"\"}}]},\"messages\":[]}"
+            }
+        ],
+        "isError": false,
+        "structuredContent": {
+            "ucp": {
+                "version": "2026-08-25",
+                "status": "success",
+                "services": {
+                    "dev.ucp.shopping": []
+                },
+                "capabilities": {
+                    "dev.ucp.shopping.checkout": [
+                        {
+                            "version": "2026-08-25",
+                            "spec": "https://ucp.dev/2026-08-25/specification/shopping/checkout/",
+                            "schema": "https://ucp.dev/2026-08-25/schemas/shopping/checkout.json"
+                        }
+                    ],
+                    "dev.ucp.shopping.fulfillment": [
+                        {
+                            "version": "2026-08-25",
+                            "spec": "https://ucp.dev/2026-08-25/specification/shopping/extensions/fulfillment/",
+                            "schema": "https://ucp.dev/2026-08-25/schemas/shopping/fulfillment.json",
+                            "extends": [
+                                "dev.ucp.shopping.checkout",
+                                "dev.ucp.shopping.cart"
+                            ],
+                            "requires": {
+                                "protocol": {
+                                    "min": "2026-08-25"
+                                }
+                            },
+                            "config": {
+                                "multi_destination": [],
+                                "method_combinations": [
+                                    [
+                                        "shipping"
+                                    ],
+                                    [
+                                        "pickup"
+                                    ]
+                                ]
+                            }
+                        }
+                    ],
+                    "dev.ucp.shopping.buyer_consent": [
+                        {
+                            "version": "2026-08-25",
+                            "spec": "https://ucp.dev/2026-08-25/specification/shopping/extensions/buyer-consent/",
+                            "schema": "https://ucp.dev/2026-08-25/schemas/shopping/buyer_consent.json",
+                            "extends": [
+                                "dev.ucp.shopping.cart",
+                                "dev.ucp.shopping.checkout"
+                            ],
+                            "requires": {
+                                "protocol": {
+                                    "min": "2026-08-25"
+                                }
+                            }
+                        }
+                    ],
+                    "dev.ucp.shopping.discount": [
+                        {
+                            "version": "2026-08-25",
+                            "spec": "https://ucp.dev/2026-08-25/specification/shopping/extensions/discount/",
+                            "schema": "https://ucp.dev/2026-08-25/schemas/shopping/discount.json",
+                            "extends": [
+                                "dev.ucp.shopping.checkout",
+                                "dev.ucp.shopping.cart"
+                            ],
+                            "requires": {
+                                "protocol": {
+                                    "min": "2026-08-25"
+                                }
+                            }
+                        }
+                    ],
+                    "dev.ucp.shopping.cart": [
+                        {
+                            "version": "2026-08-25",
+                            "spec": "https://ucp.dev/2026-08-25/specification/shopping/cart/",
+                            "schema": "https://ucp.dev/2026-08-25/schemas/shopping/cart.json"
+                        }
+                    ],
+                    "dev.ucp.shopping.order": [
+                        {
+                            "version": "2026-08-25",
+                            "spec": "https://ucp.dev/2026-08-25/specification/shopping/order/",
+                            "schema": "https://ucp.dev/2026-08-25/schemas/shopping/order.json"
+                        }
+                    ],
+                    "dev.ucp.shopping.permalink": [
+                        {
+                            "version": "2026-08-25",
+                            "spec": "https://ucp.dev/2026-08-25/specification/permalink/",
+                            "schema": "https://ucp.dev/2026-08-25/schemas/shopping/permalink.json",
+                            "config": {
+                                "endpoint": "https://test-store-sample.myshopify.com/buy"
+                            }
+                        }
+                    ],
+                    "dev.shopify.shopping.declared_fields": [
+                        {
+                            "version": "2026-08-25",
+                            "spec": "https://shopify.dev/docs/agents/carts-and-checkout/declared-fields",
+                            "schema": "https://shopify.dev/ucp/schemas/2026-08-25/shopify_shopping_declared_fields.json",
+                            "extends": [
+                                "dev.ucp.shopping.cart",
+                                "dev.ucp.shopping.checkout",
+                                "dev.ucp.shopping.order"
+                            ],
+                            "requires": {
+                                "protocol": {
+                                    "min": "2026-08-25"
+                                }
+                            }
+                        }
+                    ],
+                    "dev.ucp.shopping.catalog.search": [
+                        {
+                            "version": "2026-08-25",
+                            "spec": "https://ucp.dev/2026-08-25/specification/shopping/catalog/",
+                            "schema": "https://ucp.dev/2026-08-25/schemas/shopping/catalog_search.json"
+                        }
+                    ],
+                    "dev.ucp.shopping.catalog.lookup": [
+                        {
+                            "version": "2026-08-25",
+                            "spec": "https://ucp.dev/2026-08-25/specification/shopping/catalog/",
+                            "schema": "https://ucp.dev/2026-08-25/schemas/shopping/catalog_lookup.json"
+                        }
+                    ],
+                    "dev.shopify.catalog": [
+                        {
+                            "version": "2026-08-25",
+                            "spec": "https://shopify.dev/docs/agents/catalog/storefront-catalog",
+                            "schema": "https://shopify.dev/ucp/schemas/2026-08-25/shopify_catalog.json",
+                            "extends": [
+                                "dev.ucp.shopping.catalog.search",
+                                "dev.ucp.shopping.catalog.lookup"
+                            ],
+                            "requires": {
+                                "protocol": {
+                                    "min": "2026-08-25"
+                                }
+                            }
+                        }
+                    ],
+                    "dev.ucp.common.ask": [
+                        {
+                            "version": "2026-08-25",
+                            "spec": "https://ucp.dev/2026-08-25/specification/common/ask/",
+                            "schema": "https://ucp.dev/2026-08-25/schemas/common/ask.json"
+                        }
+                    ]
+                },
+                "payment_handlers": {}
+            },
+            "product": {
+                "id": "gid://shopify/Product/8206745534599",
+                "title": "The Hidden Snowboard",
+                "description": {
+                    "html": ""
+                },
+                "handle": "the-hidden-snowboard",
+                "price_range": {
+                    "min": {
+                        "amount": 74995,
+                        "currency": "USD"
+                    },
+                    "max": {
+                        "amount": 74995,
+                        "currency": "USD"
+                    }
+                },
+                "list_price_range": {
+                    "min": {
+                        "amount": 0,
+                        "currency": "USD"
+                    },
+                    "max": {
+                        "amount": 0,
+                        "currency": "USD"
+                    }
+                },
+                "variants": [
+                    {
+                        "id": "gid://shopify/ProductVariant/43184917545095",
+                        "title": "Default Title",
+                        "description": {
+                            "html": ""
+                        },
+                        "price": {
+                            "amount": 74995,
+                            "currency": "USD"
+                        },
+                        "availability": {
+                            "available": true
+                        },
+                        "options": [
+                            {
+                                "name": "Title",
+                                "label": "Default Title"
+                            }
+                        ],
+                        "media": [
+                            {
+                                "type": "image",
+                                "url": "https://cdn.shopify.com/s/files/1/0685/0779/5591/files/Main_c8ff0b5d-c712-429a-be00-b29bd55cbc9d.jpg?v=1757543692",
+                                "alt_text": "The top view and bottom view of a snowboard. The top view is black with a singular peach cube.\n        The bottom view has a graphic of a stack of blocks in a gradient from light blue, to pink to peach."
+                            }
+                        ],
+                        "requires": {
+                            "shipping": true,
+                            "selling_plan": false
+                        },
+                        "checkout_url": "https://test-store-sample.myshopify.com/cart/43184917545095:1"
+                    }
+                ],
+                "options": [
+                    {
+                        "name": "Title",
+                        "values": [
+                            {
+                                "label": "Default Title"
+                            }
+                        ]
+                    }
+                ],
+                "media": [
+                    {
+                        "type": "image",
+                        "url": "https://cdn.shopify.com/s/files/1/0685/0779/5591/files/Main_c8ff0b5d-c712-429a-be00-b29bd55cbc9d.jpg?v=1757543692",
+                        "alt_text": "The top view and bottom view of a snowboard. The top view is black with a singular peach cube.\n        The bottom view has a graphic of a stack of blocks in a gradient from light blue, to pink to peach."
+                    }
+                ],
+                "selected": [
+                    {
+                        "name": "Title",
+                        "label": "Default Title"
+                    }
+                ],
+                "gift_card": false,
+                "collections": [
+                    {
+                        "id": "gid://shopify/Collection/306674860167",
+                        "handle": "automated-collection",
+                        "title": "Automated Collection",
+                        "description": {
+                            "html": ""
+                        }
+                    }
+                ]
+            },
+            "messages": []
+        }
+    }
+}

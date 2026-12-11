@@ -1,0 +1,87 @@
+{
+  "add_to_cart": {
+    "name": "add_to_cart",
+    "description": "Add a specific variant to the shopper's cart. Only use a variant id returned by get_product_details, and only when the shopper asks to add or buy something.",
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "variantId": {
+          "type": "number"
+        },
+        "quantity": {
+          "default": 1,
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "title": {
+          "type": "string",
+          "description": "Product title plus variant, e.g. \"Harness - Medium / Blue\""
+        },
+        "price": {
+          "type": "string"
+        },
+        "image": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "variantId",
+        "title",
+        "price"
+      ]
+    },
+    "output": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "added": {
+          "type": "boolean"
+        },
+        "cartItemCount": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "added",
+        "cartItemCount"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "checkout": {
+    "name": "checkout",
+    "description": "Open Shopify's secure checkout for everything in the shopper's cart. Only call it when the shopper asks to check out or pay. opened: true means the checkout screen is showing, NOT that an order was placed; the shopper still has to pay. reason explains opened: false.",
+    "input": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {}
+    },
+    "output": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "opened": {
+          "type": "boolean"
+        },
+        "reason": {
+          "type": "string",
+          "enum": [
+            "empty_cart",
+            "already_open",
+            "busy",
+            "failed"
+          ]
+        }
+      },
+      "required": [
+        "opened"
+      ],
+      "additionalProperties": false
+    }
+  }
+}
