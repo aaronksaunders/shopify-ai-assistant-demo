@@ -4,6 +4,8 @@ A reference server for [capacitor-shopify-assistant](https://www.npmjs.com/packa
 [Build your own server](../BUILD-YOUR-OWN-SERVER.md). Built with
 [TanStack Start](https://tanstack.com/start) and [TanStack AI](https://tanstack.com/ai) v1, with Claude or a local Ollama model.
 
+Prefer Express and the Vercel AI SDK? A smaller server built on this one's code is in [`examples/express`](../examples/express).
+
 ```
 http://localhost:5173/?store=your-store.myshopify.com
 ```
